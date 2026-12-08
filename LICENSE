@@ -1,0 +1,18 @@
+Lintang CLI (lnt) binary licence
+
+Copyright (c) 2026 Seto Elkahfi. Licensed exclusively to Splitfire AB, Sweden.
+All rights reserved.
+
+You may download, install and run unmodified copies of lnt, on your own machines
+and in your CI, to review code you have the right to share. You may not modify,
+reverse engineer, redistribute or sell it, except where the law allows this
+regardless of this licence. Official package managers and registries may host and
+deliver the unmodified binaries.
+
+lnt sends the change under review, and the files it needs, to Onde Inference to
+produce a review. See https://lintang.ai/privacy.
+
+lnt is provided as it is, without warranty of any kind. To the extent the law
+allows, Splitfire AB and Seto Elkahfi are not liable for any loss arising from its
+use. Its findings are suggestions from an automated reviewer and can be wrong or
+incomplete. Swedish law applies.
